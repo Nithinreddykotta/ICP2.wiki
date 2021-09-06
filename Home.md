@@ -23,3 +23,9 @@ Screenshots for Qustions 1 and 2
 ![CSS task Q1 and Q2 code1](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/CSS%20Task%20code1.PNG)
 ![CSS Task Q1 and Q2 code 2](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/CSS%20Task%20Code2.PNG)
 ![CSS Task Q1 and Q2 Output](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/CSS%20Task%20output.PNG)
+
+## CSS Task Question 3 Color Grid
+* Created a color grid as Mentioned in the question and please find the screenshots below
+![Color grid Code](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/Color%20grid%20code.PNG)
+![Color grid Stylesheet](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/Color%20grid%20stylesheet.PNG)
+![Color grid output](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/Color%20Grid%20output.PNG)
