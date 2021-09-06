@@ -16,7 +16,7 @@
 ![HTML Task OUtput 1](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/HTML%20TASk%20output1.PNG)
 ![HTML Task Output3](https://github.com/Nithinreddykotta/ICP2/blob/main/Pictures/HTML%20Task%20output%203.PNG)
 
-## CSS Task
+## CSS Task Questions 1&2
 Screenshots for Qustions 1 and 2
 * Downloaded Source code in the Inclass folder
 * Please find the screenshots below
